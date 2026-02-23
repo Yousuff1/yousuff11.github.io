@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Favorite Childhood Toy - Beyblade</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Let It Rip!</h1>
+        <p>Why Beyblade Is My Favorite Childhood Toy</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#special">Why It's Special</a></li>
+            <li><a href="#memories">Memories</a></li>
+            <li><a href="#impact">Impact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Beyblade</h2>
+            <p>
+                Beyblade is a spinning battle-top toy that became extremely popular 
+                in the late 1990s and early 2000s. Inspired by the animated series,
+                kids would battle their tops in arenas to test strength, speed, and strategy.
+            </p>
+        </section>
+
+        <section id="special">
+            <h2>Why It’s So Special</h2>
+            <p>
+                Beyblade was more than just a toy to me. It was a dream brought to life.
+                Watching the show made it feel powerful and exciting, and owning one
+                made me feel connected to that world.
+            </p>
+        </section>
+
+        <section id="memories">
+            <h2>Childhood Memories</h2>
+            <p>
+                I remember seeing my first Beyblade in a store and feeling pure excitement.
+                Convincing my mom to buy it was unforgettable. Playing at home and battling
+                friends created some of my happiest childhood memories.
+            </p>
+        </section>
+
+        <section id="impact">
+            <h2>Its Impact on Me</h2>
+            <p>
+                Beyblade taught me competition, strategy, and sportsmanship.
+                It helped me bond with friends and experience the thrill of both
+                winning and losing.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created by [Your Name] | Childhood Toy Project</p>
+    </footer>
+
+</body>
+</html>
+
+
+/* General Page Styling */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #1f4037, #99f2c8);
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #0f2027;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3rem;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Navigation */
+nav {
+    background-color: #203a43;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 0;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    color: #99f2c8;
+}
+
+/* Sections */
+section {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+section h2 {
+    color: #0f2027;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #0f2027;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
